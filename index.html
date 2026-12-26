@@ -1,98 +1,69 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Indush Prakriti Creations Pvt. Ltd. | B2B Fashion Studio</title>
-  <script src="https://tailwindcss.com"></script>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Indush Prakriti Creations Pvt. Ltd. | B2B Fashion Studio</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,sans-serif;background:#FAF8F5;color:#1C1917;line-height:1.6}
+.serif{font-family:Georgia,'Times New Roman',serif}
+.banner{background:#1C1917;color:#FDE68A;text-align:center;font-size:12px;padding:8px 16px}
+header{background:#FAF8F5;border-bottom:1px solid #E7E5E4;position:sticky;top:0;z-index:10}
+.nav{max-width:1100px;margin:auto;padding:16px 24px;display:flex;justify-content:space-between;align-items:center}
+.btn{background:#1C1917;color:#fff;padding:10px 22px;border-radius:99px;text-decoration:none;font-size:13px;font-weight:600;display:inline-block}
+.btn-out{border:1px solid #A8A29E;color:#1C1917;padding:10px 22px;border-radius:99px;text-decoration:none;font-size:13px;font-weight:600;display:inline-block}
+.hero{max-width:1100px;margin:auto;padding:60px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:40px;align-items:center}
+.tag{background:#FEF3C7;color:#78350F;font-size:12px;font-weight:600;padding:5px 14px;border-radius:99px;display:inline-block;margin-bottom:16px}
+h1{font-size:44px;line-height:1.12;margin-bottom:16px}
+.hero img{width:100%;height:380px;object-fit:cover;border-radius:20px;box-shadow:0 20px 40px rgba(0,0,0,.12)}
+.sec{background:#fff;padding:60px 24px;border-top:1px solid #E7E5E4;border-bottom:1px solid #E7E5E4}
+.wrap{max-width:1100px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;margin-top:28px}
+.card{background:#FAF8F5;border:1px solid #E7E5E4;border-radius:16px;padding:24px}
+.pcard{background:#fff;border:1px solid #E7E5E4;border-radius:16px;overflow:hidden}
+.pcard img{width:100%;height:210px;object-fit:cover}
+.cta{background:#1C1917;color:#fff;border-radius:24px;padding:48px 24px;text-align:center;max-width:900px;margin:60px auto}
+footer{text-align:center;font-size:12px;color:#78716C;padding:24px}
+</style>
 </head>
-<body class="bg-[#FAF8F5] text-stone-900 font-sans antialiased">
+<body>
+<div class="banner">✨ Exclusive Homepage Concept for <b>Indush Prakriti Creations Pvt. Ltd.</b> — Crafted by AlBadi AI Studio</div>
+<header><div class="nav">
+<div><div class="serif" style="font-size:22px;font-weight:700;letter-spacing:1px">INDUSH PRAKRITI</div><div style="font-size:10px;letter-spacing:3px;color:#78716C">CREATIONS PVT. LTD.</div></div>
+<a href="#enquiry" class="btn">Request B2B Quote</a>
+</div></header>
 
-  <div class="bg-stone-900 text-amber-200 text-xs py-2 px-4 text-center">
-    ✨ Exclusive Homepage Concept for <b>Indush Prakriti Creations Pvt. Ltd.</b> — Crafted by AlBadi AI Studio
-  </div>
+<section class="hero">
+<div>
+<span class="tag">🇮🇳 India & International B2B Apparel Partner</span>
+<h1 class="serif">From Sketch to <em style="color:#92400E">Global Runway</em> Collections.</h1>
+<p style="color:#57534E;margin-bottom:24px">End-to-end B2B fashion design, sustainable textile sourcing, private-label sampling, and scalable garment export for global retail brands.</p>
+<a href="#enquiry" class="btn" style="margin-right:10px">Start B2B Project →</a>
+<a href="#portfolio" class="btn-out">View Lookbook</a>
+</div>
+<img src="https://unsplash.com" alt="Fashion Studio">
+</section>
 
-  <header class="bg-[#FAF8F5]/95 border-b border-stone-200 sticky top-0 z-50">
-    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-      <div>
-        <h1 class="text-2xl font-serif font-bold tracking-wide">INDUSH PRAKRITI</h1>
-        <p class="text-[10px] uppercase tracking-[0.25em] text-stone-500">Creations Pvt. Ltd.</p>
-      </div>
-      <div class="hidden md:flex gap-6 text-sm text-stone-600">
-        <a href="#services" class="hover:text-stone-900">Capabilities</a>
-        <a href="#portfolio" class="hover:text-stone-900">Portfolio</a>
-        <a href="#enquiry" class="hover:text-stone-900">B2B Enquiry</a>
-      </div>
-      <a href="#enquiry" class="bg-stone-900 text-white text-xs px-5 py-2.5 rounded-full hover:bg-amber-900">Request Quote</a>
-    </div>
-  </header>
-
-  <section class="max-w-6xl mx-auto px-6 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
-    <div class="space-y-5">
-      <span class="bg-amber-100 text-amber-950 text-xs font-semibold px-3 py-1 rounded-full">🇮🇳 India & International B2B Apparel Partner</span>
-      <h2 class="text-4xl md:text-6xl font-serif font-bold leading-tight">From Sketch to <span class="italic text-amber-900">Global Runway</span> Collections.</h2>
-      <p class="text-stone-600 leading-relaxed">End-to-end B2B fashion design, sustainable textile sourcing, private-label sampling, and scalable garment export for global retail brands.</p>
-      <div class="flex gap-4 pt-2">
-        <a href="#enquiry" class="bg-stone-900 text-white px-6 py-3 rounded-full text-sm font-medium">Start B2B Project →</a>
-        <a href="#portfolio" class="border border-stone-300 px-6 py-3 rounded-full text-sm font-medium">View Lookbook</a>
-      </div>
-    </div>
-    <div class="rounded-2xl overflow-hidden shadow-xl border border-stone-200">
-      <img src="https://unsplash.com" alt="Fashion Studio" class="w-full h-96 object-cover" />
-    </div>
-  </section>
-
-  <section id="services" class="bg-white py-16 border-y border-stone-200">
-    <div class="max-w-6xl mx-auto px-6">
-      <h3 class="text-3xl font-serif font-bold mb-8">B2B Capabilities</h3>
-      <div class="grid md:grid-cols-3 gap-6">
-        <div class="p-6 rounded-2xl bg-[#FAF8F5] border border-stone-200">
-          <h4 class="font-serif text-xl font-bold">🪡 Bespoke Design & Tech Packs</h4>
-          <p class="text-sm text-stone-600 mt-2">Trend forecasting, CAD illustrations, and production-ready tech packs tailored for global buyers.</p>
-        </div>
-        <div class="p-6 rounded-2xl bg-[#FAF8F5] border border-stone-200">
-          <h4 class="font-serif text-xl font-bold">🌿 Sustainable Textiles</h4>
-          <p class="text-sm text-stone-600 mt-2">Organic cottons, handloom silks, and certified eco-fabrics sourced ethically across India.</p>
-        </div>
-        <div class="p-6 rounded-2xl bg-[#FAF8F5] border border-stone-200">
-          <h4 class="font-serif text-xl font-bold">🚢 Private Label & Export</h4>
-          <p class="text-sm text-stone-600 mt-2">Flexible MOQs, strict quality checks, custom branding, and seamless international delivery.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="portfolio" class="max-w-6xl mx-auto px-6 py-16">
-    <h3 class="text-3xl font-serif font-bold mb-8 text-center">Curated B2B Showcase</h3>
-    <div class="grid md:grid-cols-3 gap-6">
-      <div class="rounded-2xl overflow-hidden border border-stone-200 bg-white">
-        <img src="https://unsplash.com" class="w-full h-56 object-cover" />
-        <div class="p-4"><p class="text-xs text-amber-900 font-semibold">European Export</p><h4 class="font-serif text-xl font-bold">Linen Resortwear Edit</h4></div>
-      </div>
-      <div class="rounded-2xl overflow-hidden border border-stone-200 bg-white">
-        <img src="https://unsplash.com" class="w-full h-56 object-cover" />
-        <div class="p-4"><p class="text-xs text-amber-900 font-semibold">Private Label D2C</p><h4 class="font-serif text-xl font-bold">Structured Minimalist Capsule</h4></div>
-      </div>
-      <div class="rounded-2xl overflow-hidden border border-stone-200 bg-white">
-        <img src="https://unsplash.com" class="w-full h-56 object-cover" />
-        <div class="p-4"><p class="text-xs text-amber-900 font-semibold">US & UK Retail</p><h4 class="font-serif text-xl font-bold">Organic Cotton Essentials</h4></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="enquiry" class="max-w-4xl mx-auto px-6 pb-20">
-    <div class="bg-stone-900 text-white rounded-3xl p-8 md:p-12 text-center space-y-4">
-      <h3 class="text-3xl font-serif font-bold">Start Your Next B2B Collection</h3>
-      <p class="text-stone-300 text-sm max-w-lg mx-auto">Connect directly with our merchandising & design team for sampling, tech packs, and export orders.</p>
-      <div class="flex flex-wrap justify-center gap-4 pt-3">
-        <a href="mailto:business@indushprakriti.com" class="bg-amber-600 hover:bg-amber-500 text-white px-6 py-3 rounded-full text-sm font-medium">📩 Send B2B Enquiry</a>
-        <a href="https://wa.me" class="bg-emerald-600 hover:bg-emerald-500 text-white px-6 py-3 rounded-full text-sm font-medium">💬 WhatsApp B2B Desk</a>
-      </div>
-    </div>
-  </section>
-
-  <footer class="text-center text-xs text-stone-500 pb-8">
-    © 2026 Indush Prakriti Creations Pvt. Ltd. | Homepage UI Concept by AlBadi AI Studio
-  </footer>
-</body>
-</html>
+<section class="sec"><div class="wrap">
+<h2 class="serif" style="font-size:32px">B2B Capabilities</h2>
+<div class="grid">
+<div class="card"><h3 class="serif" style="font-size:20px;margin-bottom:8px">🪡 Bespoke Design & Tech Packs</h3><p style="font-size:14px;color:#57534E">Trend forecasting, CAD illustrations, and production-ready tech packs tailored for international fashion buyers.</p></div>
+<div class="card"><h3 class="serif" style="font-size:20px;margin-bottom:8px">🌿 Sustainable Textiles</h3><p style="font-size:14px;color:#57534E">Organic cottons, handloom silks, natural dyes, and certified eco-fabrics sourced ethically across India.</p></div>
+<div class="card"><h3 class="serif" style="font-size:20px;margin-bottom:8px">🚢 Private Label & Export</h3><p style="font-size:14px;color:#57534E">Flexible MOQs, strict quality assurance, custom branding, and seamless global delivery.</p></div>
+</div></div>
+</section>
+<section id="portfolio" style="padding:60px 24px"><div class="wrap">
+<h2 class="serif" style="font-size:32px;text-align:center">Curated B2B Showcase</h2>
+<div class="grid">
+<div class="pcard"><img src="https://unsplash.com"><div style="padding:18px"><div style="font-size:11px;color:#92400E;font-weight:700">EUROPEAN EXPORT</div><h3 class="serif" style="font-size:20px">Linen Resortwear Edit</h3></div></div>
+<div class="pcard"><img src="https://unsplash.com"><div style="padding:18px"><div style="font-size:11px;color:#92400E;font-weight:700">PRIVATE LABEL D2C</div><h3 class="serif" style="font-size:20px">Structured Minimalist Capsule</h3></div></div>
+<div class="pcard"><img src="https://unsplash.com"><div style="padding:18px"><div style="font-size:11px;color:#92400E;font-weight:700">US & UK RETAIL</div><h3 class="serif" style="font-size:20px">Organic Cotton Essentials</h3></div></div>
+</div></div></section>
+<section id="enquiry" style="padding:0 24px"><div class="cta">
+<h2 class="serif" style="font-size:34px;margin-bottom:12px">Start Your Next B2B Collection</h2>
+<p style="color:#D6D3D1;font-size:14px;max-width:520px;margin:0 auto 24px">Connect directly with our merchandising & design team for sampling, tech packs, and export orders.</p>
+<a href="mailto:business@indushprakriti.com" class="btn" style="background:#D97706;margin:4px">📩 Send B2B Enquiry</a>
+<a href="https://wa.me" class="btn" style="background:#059669;margin:4px">💬 WhatsApp B2B Desk</a>
+</div></section>
+<footer>© 2026 Indush Prakriti Creations Pvt. Ltd. | Homepage UI Concept by AlBadi AI Studio</footer>
+</body></html>
